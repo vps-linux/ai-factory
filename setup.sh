@@ -8,14 +8,14 @@
 set -euo pipefail
 
 export DEBIAN_FRONTEND=noninteractive
-WORKDIR="$HOME/ai-factory"
-mkdir -p "$WORKDIR"
-cd "$WORKDIR"
+cd /root
+WORKDIR="/root/ai-factory"
 
 echo "[$(date)] === AI-FACTORY BOOT START ==="
 
 # ----------------------------------------------------------
 # 1. PULL LATEST CONFIG (self-healing across resets)
+#    NOTE: never cd into WORKDIR before potentially removing it.
 # ----------------------------------------------------------
 if [ ! -d "$WORKDIR/.git" ]; then
   rm -rf "$WORKDIR"
