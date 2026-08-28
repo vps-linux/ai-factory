@@ -1,0 +1,12 @@
+# Each line = one product prompt (SDXL). Add/remove freely.
+# These are pre-written so generation needs NO manual input each boot.
+masterpiece, best quality, digital art logo for tech startup, minimalist, blue and white
+cinematic portrait of a futuristic warrior, highly detailed, dramatic lighting
+fantasy landscape, floating islands, golden hour, concept art
+abstract wallpaper, neon gradients, 4k, smooth shapes
+cute mascot character design, flat illustration, pastel colors
+cyberpunk city street, rain, neon signs, wide angle
+book cover art, mystery novel, dark atmosphere
+watercolor floral pattern, seamless tile, pastel
+retro anime style, sunny day, 80s aesthetic
+geometric logo mark, monochrome, bold
